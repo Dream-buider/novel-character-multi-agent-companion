@@ -1,0 +1,323 @@
+:root {
+  --bg: #0f0b14;
+  --text: #f7f4ff;
+  --muted: #b8b1c6;
+  --accent: #6d3eff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  color: var(--text);
+  font-family: "Segoe UI Variable", "Microsoft YaHei UI", sans-serif;
+  background:
+    radial-gradient(circle at top center, rgba(109, 62, 255, 0.12), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(109, 62, 255, 0.08), transparent 22%),
+    linear-gradient(180deg, #15101d 0%, #0d0b13 48%, #060608 100%);
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+body::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.58), transparent 92%);
+}
+
+body::after {
+  background: radial-gradient(circle at center, transparent 55%, rgba(0, 0, 0, 0.34) 100%);
+}
+
+.noise-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 0.7px, transparent 0.7px);
+  background-size: 11px 11px;
+}
+
+.landing-body {
+  overflow: hidden;
+}
+
+.landing-shell {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.sphere-stage {
+  position: relative;
+  min-height: calc(100vh - 48px);
+  overflow: hidden;
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.06), transparent 18%),
+    radial-gradient(circle at 85% 8%, rgba(255, 255, 255, 0.05), transparent 18%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.98), rgba(0, 0, 0, 1));
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+}
+
+.sphere-stage::before,
+.sphere-stage::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0.32;
+}
+
+.sphere-stage::before {
+  width: 360px;
+  height: 360px;
+  left: -140px;
+  top: -160px;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.28), transparent 72%);
+}
+
+.sphere-stage::after {
+  width: 300px;
+  height: 300px;
+  right: -140px;
+  top: 30px;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.24), transparent 72%);
+}
+
+.landing-mark {
+  position: absolute;
+  top: 34px;
+  left: 40px;
+  z-index: 20;
+  user-select: none;
+}
+
+.landing-mark h1,
+.face-title h2 {
+  margin: 0;
+  font-size: clamp(42px, 5vw, 76px);
+  line-height: 0.94;
+}
+
+.landing-mark p,
+.face-title p,
+.face-description p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.landing-mark p {
+  font-size: 14px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.sphere-scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  perspective: 1500px;
+  cursor: grab;
+  touch-action: none;
+}
+
+.sphere-scene.is-dragging {
+  cursor: grabbing;
+}
+
+.sphere-disc {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 120px;
+  border: 0;
+  padding: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  transform-origin: center center;
+  background: #121212;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.3);
+}
+
+.sphere-disc::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(180deg, transparent 18%, rgba(0, 0, 0, 0.18) 100%);
+}
+
+.sphere-disc img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sphere-disc.is-front {
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.38);
+}
+
+.stage-copy {
+  position: absolute;
+  z-index: 20;
+  max-width: 340px;
+  user-select: none;
+}
+
+.face-title {
+  left: 56px;
+  top: 50%;
+  transform: translate(20%, -50%);
+}
+
+.face-description {
+  top: 50%;
+  right: 20px;
+  max-width: 14ch;
+  transform: translate(0, -50%);
+}
+
+.face-description strong {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 18px;
+  letter-spacing: 0.06em;
+}
+
+.face-title.active,
+.face-description.active,
+.action-button.active {
+  opacity: 1;
+  pointer-events: auto;
+  transition: 0.5s ease;
+}
+
+.face-title.active {
+  transform: translate(20%, -50%);
+}
+
+.face-description.active {
+  transform: translate(-88%, -50%);
+}
+
+.face-title.inactive,
+.face-description.inactive,
+.action-button.inactive {
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.12s ease;
+}
+
+.face-title.inactive {
+  transform: translate(6%, -50%);
+}
+
+.face-description.inactive {
+  transform: translate(-58%, -50%);
+}
+
+.action-button {
+  position: absolute;
+  left: 50%;
+  z-index: 21;
+  width: 74px;
+  height: 74px;
+  display: grid;
+  place-items: center;
+  border: 5px solid #000;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.36);
+}
+
+.action-button.active {
+  bottom: 64px;
+  transform: translateX(-50%) scale(1);
+}
+
+.action-button.inactive {
+  bottom: -90px;
+  transform: translateX(-50%) scale(0);
+}
+
+.action-button-icon {
+  position: relative;
+  top: 1px;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.stage-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  z-index: 20;
+  transform: translateX(-50%);
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(16, 16, 20, 0.72);
+  color: var(--muted);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+@media (max-width: 1100px) {
+  .landing-mark {
+    top: 28px;
+    left: 28px;
+  }
+
+  .stage-copy {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .landing-shell {
+    padding: 12px;
+  }
+
+  .sphere-stage {
+    min-height: calc(100vh - 24px);
+    border-radius: 24px;
+  }
+
+  .landing-mark h1 {
+    font-size: 28px;
+  }
+
+  .landing-mark p {
+    font-size: 12px;
+  }
+
+  .stage-hint {
+    width: min(92%, 420px);
+    white-space: normal;
+    text-align: center;
+  }
+}

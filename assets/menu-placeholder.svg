@@ -1,0 +1,25 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <circle cx="600" cy="322" r="236" fill="url(#halo)" opacity="0.9"/>
+  <rect x="194" y="162" width="812" height="812" rx="72" stroke="#A885FF" stroke-width="8" stroke-dasharray="18 18" opacity="0.6"/>
+  <path d="M396 748C469 668 541 630 602 630C667 630 737 666 806 748" stroke="#8AE2FF" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="600" cy="414" r="94" stroke="#F4EAFD" stroke-width="16"/>
+  <circle cx="600" cy="372" r="18" fill="#F4EAFD"/>
+  <circle cx="552" cy="404" r="14" fill="#F4EAFD"/>
+  <circle cx="648" cy="404" r="14" fill="#F4EAFD"/>
+  <rect x="454" y="828" width="292" height="22" rx="11" fill="#8AE2FF" opacity="0.6"/>
+  <circle cx="230" cy="972" r="74" fill="#A885FF" opacity="0.16"/>
+  <circle cx="980" cy="182" r="56" fill="#8AE2FF" opacity="0.18"/>
+  <text x="116" y="134" fill="#FAF7FF" font-family="Microsoft YaHei, sans-serif" font-size="72" font-weight="700">待替换素材</text>
+  <text x="116" y="220" fill="#CEC5DC" font-family="Microsoft YaHei, sans-serif" font-size="36">预留角色卡 · 后续可直接替换新人物海报</text>
+  <defs>
+    <linearGradient id="bg" x1="600" y1="0" x2="600" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16111C"/>
+      <stop offset="1" stop-color="#0C0A10"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 322) rotate(90) scale(236)">
+      <stop stop-color="#BA95FF"/>
+      <stop offset="1" stop-color="#BA95FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

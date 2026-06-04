@@ -1,0 +1,35 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <circle cx="620" cy="276" r="210" fill="url(#glow)" opacity="0.85"/>
+  <rect x="132" y="734" width="936" height="334" rx="44" fill="url(#desk)" opacity="0.96"/>
+  <path d="M799 360C799 521 713 668 600 793C490 671 409 521 409 364C409 231 497 136 604 136C711 136 799 231 799 360Z" fill="url(#robe)"/>
+  <path d="M703 275C703 346 657 404 600 404C543 404 497 346 497 275C497 204 543 146 600 146C657 146 703 204 703 275Z" fill="#F4DCCB"/>
+  <path d="M469 323C455 206 522 118 604 118C687 118 748 192 738 301C713 240 664 213 604 215C547 216 513 235 469 323Z" fill="#5E3D2F"/>
+  <path d="M525 290C550 273 648 273 674 290" stroke="#241D28" stroke-width="12" stroke-linecap="round"/>
+  <path d="M571 335C591 348 609 348 629 335" stroke="#241D28" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="553" cy="306" r="12" fill="#241D28"/>
+  <circle cx="648" cy="306" r="12" fill="#241D28"/>
+  <rect x="190" y="822" width="206" height="154" rx="24" fill="#8452FF" opacity="0.8"/>
+  <rect x="812" y="822" width="206" height="154" rx="24" fill="#B27CFF" opacity="0.46"/>
+  <text x="114" y="126" fill="#FAF6FF" font-family="Microsoft YaHei, sans-serif" font-size="72" font-weight="700">赫敏</text>
+  <text x="114" y="210" fill="#D1C2E7" font-family="Microsoft YaHei, sans-serif" font-size="36">理性系占位卡 · 用于测试多角色入口</text>
+  <defs>
+    <linearGradient id="bg" x1="600" y1="0" x2="600" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#211732"/>
+      <stop offset="1" stop-color="#0D0B16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(620 276) rotate(90) scale(210)">
+      <stop stop-color="#E9D2FF"/>
+      <stop offset="1" stop-color="#E9D2FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="desk" x1="600" y1="734" x2="600" y2="1068" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35244C"/>
+      <stop offset="1" stop-color="#171020"/>
+    </linearGradient>
+    <linearGradient id="robe" x1="604" y1="136" x2="604" y2="793" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7D2A0"/>
+      <stop offset="0.2" stop-color="#433961"/>
+      <stop offset="1" stop-color="#17172A"/>
+    </linearGradient>
+  </defs>
+</svg>

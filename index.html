@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 小说角色互动系统</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="landing-body">
+  <div class="noise-layer" aria-hidden="true"></div>
+
+  <main class="landing-shell">
+    <section class="sphere-stage" id="sphereStage" aria-label="角色球面入口舞台">
+      <div class="landing-mark">
+        <h1>AI 小说角色互动系统</h1>
+        <p>基于多智能体协同的角色问答 Demo</p>
+      </div>
+
+      <div class="stage-copy face-title active" id="faceTitle">
+        <h2 id="activeTitle">林黛玉</h2>
+        <p id="activeTraits">敏感、多愁善感、聪慧，表达含蓄但情绪细腻。</p>
+      </div>
+
+      <div class="stage-copy face-description active" id="faceDescription">
+        <p id="activeDescription">点击下方 bubble 进入林黛玉问答 Demo 页面。</p>
+        <strong id="activeWork">《红楼梦》</strong>
+      </div>
+
+      <div class="sphere-scene" id="sphereScene"></div>
+
+      <button class="action-button active" id="actionButton" type="button" aria-label="进入当前角色">
+        <span class="action-button-icon">↗</span>
+      </button>
+
+      <div class="stage-hint" id="stageHint">拖拽旋转球面，当前 demo 入口为林黛玉</div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

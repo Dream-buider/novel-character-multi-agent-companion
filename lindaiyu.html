@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>林黛玉问答 Demo</title>
+  <link rel="stylesheet" href="./lindaiyu.css">
+</head>
+<body class="demo-body">
+  <main class="demo-shell" id="demoShell">
+    <div class="demo-background background-default" aria-hidden="true"></div>
+    <div class="demo-background background-answer" aria-hidden="true"></div>
+    <div class="demo-mask" aria-hidden="true"></div>
+    <aside class="left-stage" aria-hidden="true">
+      <div class="left-stage-panel left-stage-default"></div>
+      <div class="left-stage-panel left-stage-answer"></div>
+    </aside>
+
+    <a class="back-home" href="./index.html">返回角色入口</a>
+
+    <section class="demo-overlay" aria-label="林黛玉问答交互层">
+      <header class="demo-header">
+        <span class="demo-badge">林黛玉问答 Demo</span>
+        <h1>多智能体协同角色问答演示</h1>
+        <p>点击“开始问答”后，四个智能体将按顺序运行，等总导演整合完成后再切换到问答后状态。</p>
+      </header>
+
+      <section class="ask-panel">
+        <label class="ask-box" for="questionInput">
+          <span class="ask-label">用户输入</span>
+          <textarea id="questionInput" maxlength="100">你为何今日又似有心事？</textarea>
+        </label>
+        <button class="ask-button" id="startButton" type="button">开始问答</button>
+      </section>
+
+      <div class="flow-status" id="flowStatus">当前状态：等待启动多智能体协同流程</div>
+
+      <section class="agent-grid" aria-label="智能体流程卡片">
+        <article class="agent-card" data-agent="dialogue">
+          <div class="agent-head">
+            <h2>Agent 1 角色对话师</h2>
+            <span class="agent-state" id="stateDialogue">待命</span>
+          </div>
+          <p class="agent-desc">负责根据林黛玉设定生成符合人物性格的回答。</p>
+          <p class="agent-output" id="outputDialogue">输出：等待任务分发。</p>
+        </article>
+
+        <article class="agent-card" data-agent="action">
+          <div class="agent-head">
+            <h2>Agent 2 动作分析师</h2>
+            <span class="agent-state" id="stateAction">待命</span>
+          </div>
+          <p class="agent-desc">负责根据回答识别动作、神态与情绪倾向。</p>
+          <p class="agent-output" id="outputAction">输出：等待任务分发。</p>
+        </article>
+
+        <article class="agent-card" data-agent="scene">
+          <div class="agent-head">
+            <h2>Agent 3 场景生成师</h2>
+            <span class="agent-state" id="stateScene">待命</span>
+          </div>
+          <p class="agent-desc">负责生成与角色背景匹配的空间与氛围描述。</p>
+          <p class="agent-output" id="outputScene">输出：等待任务分发。</p>
+        </article>
+
+        <article class="agent-card" data-agent="director">
+          <div class="agent-head">
+            <h2>Agent 4 总导演</h2>
+            <span class="agent-state" id="stateDirector">待命</span>
+          </div>
+          <p class="agent-desc">负责整合前三位智能体结果，生成最终沉浸式回复。</p>
+          <p class="agent-output" id="outputDirector">输出：等待任务分发。</p>
+        </article>
+      </section>
+
+      <section class="result-panel">
+        <div class="result-head">
+          <h2>最终回答展示区</h2>
+          <span class="result-scene" id="resultScene">当前场景：潇湘馆·窗边竹影</span>
+        </div>
+        <p class="result-text" id="finalOutput">点击“开始问答”后，这里将展示总导演整合后的最终回复。</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="./lindaiyu.js"></script>
+</body>
+</html>

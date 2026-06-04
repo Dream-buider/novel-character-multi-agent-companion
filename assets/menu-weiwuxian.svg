@@ -1,0 +1,36 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <circle cx="640" cy="286" r="214" fill="url(#mist)" opacity="0.82"/>
+  <path d="M0 907C161 806 350 768 569 787C784 806 993 881 1200 1015V1200H0V907Z" fill="url(#hill)"/>
+  <path d="M792 336C792 508 714 669 602 800C494 675 413 512 413 337C413 220 493 138 602 138C711 138 792 220 792 336Z" fill="url(#robe)"/>
+  <path d="M705 267C705 339 658 399 600 399C542 399 495 339 495 267C495 195 542 135 600 135C658 135 705 195 705 267Z" fill="#F6D9C7"/>
+  <path d="M452 302C465 190 538 116 617 116C705 116 766 193 751 320C709 240 652 203 599 203C547 203 503 224 452 302Z" fill="#161920"/>
+  <path d="M526 280C551 264 648 264 674 280" stroke="#1B1923" stroke-width="12" stroke-linecap="round"/>
+  <path d="M572 331C592 345 610 345 629 331" stroke="#1B1923" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="554" cy="298" r="12" fill="#1B1923"/>
+  <circle cx="647" cy="298" r="12" fill="#1B1923"/>
+  <path d="M846 798C795 758 718 738 654 744" stroke="#FF6A5E" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="864" cy="790" r="22" fill="#FF6A5E"/>
+  <circle cx="218" cy="202" r="54" fill="#A88DFF" opacity="0.18"/>
+  <circle cx="1008" cy="934" r="86" fill="#D64E7F" opacity="0.12"/>
+  <text x="114" y="124" fill="#F9F6FF" font-family="Microsoft YaHei, sans-serif" font-size="72" font-weight="700">魏无羡</text>
+  <text x="114" y="210" fill="#C8BCD9" font-family="Microsoft YaHei, sans-serif" font-size="36">轻快系占位卡 · 用于测试横向切换节奏</text>
+  <defs>
+    <linearGradient id="bg" x1="600" y1="0" x2="600" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171426"/>
+      <stop offset="1" stop-color="#090A12"/>
+    </linearGradient>
+    <radialGradient id="mist" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 286) rotate(90) scale(214)">
+      <stop stop-color="#D5D9FF"/>
+      <stop offset="1" stop-color="#D5D9FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill" x1="600" y1="787" x2="600" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111524" stop-opacity="0"/>
+      <stop offset="1" stop-color="#06070C"/>
+    </linearGradient>
+    <linearGradient id="robe" x1="602" y1="138" x2="602" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9DBE2"/>
+      <stop offset="1" stop-color="#2A2C32"/>
+    </linearGradient>
+  </defs>
+</svg>

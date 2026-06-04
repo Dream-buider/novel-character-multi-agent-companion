@@ -1,0 +1,34 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <circle cx="626" cy="286" r="214" fill="url(#fog)" opacity="0.82"/>
+  <rect x="124" y="754" width="952" height="326" rx="42" fill="url(#street)"/>
+  <path d="M793 344C793 519 707 671 596 798C489 672 411 518 411 344C411 222 494 137 603 137C711 137 793 222 793 344Z" fill="url(#coat)"/>
+  <path d="M706 275C706 346 659 404 600 404C542 404 494 346 494 275C494 204 542 146 600 146C659 146 706 204 706 275Z" fill="#F3D8C4"/>
+  <path d="M476 289C489 178 556 122 628 122C713 122 765 206 744 320C718 253 668 226 605 228C555 229 516 242 476 289Z" fill="#2A2D38"/>
+  <path d="M528 289C554 272 648 272 673 289" stroke="#1C1D23" stroke-width="12" stroke-linecap="round"/>
+  <path d="M572 334C592 347 610 347 630 334" stroke="#1C1D23" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="554" cy="304" r="12" fill="#1C1D23"/>
+  <circle cx="648" cy="304" r="12" fill="#1C1D23"/>
+  <rect x="220" y="816" width="170" height="170" rx="24" fill="#5F6D8C" opacity="0.3"/>
+  <rect x="820" y="816" width="170" height="170" rx="24" fill="#5F6D8C" opacity="0.26"/>
+  <text x="112" y="126" fill="#FAF7FF" font-family="Microsoft YaHei, sans-serif" font-size="72" font-weight="700">夏洛克</text>
+  <text x="112" y="210" fill="#C7C0D3" font-family="Microsoft YaHei, sans-serif" font-size="36">冷静系占位卡 · 用于测试现代题材入口</text>
+  <defs>
+    <linearGradient id="bg" x1="600" y1="0" x2="600" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#19171F"/>
+      <stop offset="1" stop-color="#09090D"/>
+    </linearGradient>
+    <radialGradient id="fog" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(626 286) rotate(90) scale(214)">
+      <stop stop-color="#DDE3F1"/>
+      <stop offset="1" stop-color="#DDE3F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="street" x1="600" y1="754" x2="600" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#27252D"/>
+      <stop offset="1" stop-color="#121218"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="602" y1="137" x2="602" y2="798" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CED5DD"/>
+      <stop offset="1" stop-color="#343841"/>
+    </linearGradient>
+  </defs>
+</svg>
